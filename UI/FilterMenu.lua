@@ -354,7 +354,7 @@ local function SetupSourceMenu(root)
         ["Leatherworking"] = 4620678,
         ["Tailoring"] = 4620681,
         ["Archaeology"] = 441139,
-        ["Cooking"] = 4620671,
+        ["Cooking"] = 133971,
         ["Fishing"] = 4620674,
     }
     if ADDON.isClassic then

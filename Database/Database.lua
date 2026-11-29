@@ -386,7 +386,6 @@ ADDON.db.source = {
         [134024] = true, -- Cursed Swabby Helmet
         [141306] = true, -- Wisp in a Bottle
         [122681] = true, -- Sternfathom's Pet Journal
-        [102467] = true, -- Censer of Eternal Agony
         [130169] = true, -- Tournament Favor
         [131811] = true, -- Rocfeather Skyhorn Kite
         [129165] = true, -- Barnacle-Encrusted Gem
@@ -894,6 +893,7 @@ ADDON.db.source = {
         [116396] = true, -- LeBlanc's Recorder
 
         -- MoP classic
+        [102467] = true, -- Censer of Eternal Agony
         [265786] = true, -- Demon Hunter's Aspect
         [266999] = true, -- Swift Yak Pelt
 
